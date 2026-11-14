@@ -1,0 +1,62 @@
+sheet_row,Name,Diagnosis_Original,Grade_Original,Lymph_Metastasis_Original,Invasion_Original,Age,FIGO_Stage,Histological_Grade,Lymph_Node_Metastasis,Deep_Myometrial_Invasion,Cervical_Invasion,ANKRD62_Expression,OS_Months,OS_Status,DFS_Months,DFS_Status
+3,pateint1,Uterine well-differentiated endometrioid adenocarcinoma Stage Ia,Well-differentiated,None,Superficial myometrium,34,I/II,G1/G2,No,No,No,Low,69.6,0,69.6,0
+4,pateint2,Uterine high-grade serous carcinoma Stage IIIc,Poorly-differentiated,None,Superficial myometrium,53,III/IV,G3,No,No,No,High,23,1,20.1,1
+5,pateint3,Uterine moderately-differentiated endometrioid adenocarcinoma Stage Ia,Moderately-differentiated,None,Superficial myometrium,69,I/II,G1/G2,No,No,No,High,61.2,0,61.2,0
+6,pateint4,Uterine moderately-differentiated endometrioid adenocarcinoma Stage Ia,Moderately-differentiated,None,Deep myometrium,57,I/II,G1/G2,No,Yes,No,Low,40.4,0,40.4,0
+7,pateint5,Uterine moderately-differentiated endometrioid adenocarcinoma Stage II,Moderately-differentiated,Present,Deep myometrium,47,I/II,G1/G2,Yes,Yes,Yes,High,68.3,0,68.3,0
+8,pateint6,Uterine dedifferentiated endometrial carcinoma Stage II,Dedifferentiated,Present,Deep myometrium,51,I/II,G3,Yes,Yes,Yes,High,34,1,34,1
+9,pateint7,Uterine moderately-differentiated endometrioid adenocarcinoma Stage Ib,Moderately-differentiated,Present,Superficial myometrium,69,I/II,G1/G2,Yes,No,No,High,51.9,0,51.9,0
+10,pateint8,Uterine moderately-differentiated endometrioid adenocarcinoma Stage Ia,Moderately-differentiated,Not resected,Superficial myometrium,45,I/II,G1/G2,No,No,No,Low,82.5,0,82.5,0
+11,pateint9,Uterine moderately-differentiated endometrioid adenocarcinoma Stage Ia,Moderately-differentiated,Not resected,Superficial myometrium,50,I/II,G1/G2,No,No,No,Low,44.4,0,44.4,0
+12,pateint10,Uterine moderately-differentiated endometrioid adenocarcinoma Stage Ia,Moderately-differentiated,Not resected,Superficial myometrium,65,I/II,G1/G2,No,No,Yes,Low,38.7,0,38.7,0
+13,pateint11,Uterine moderately-differentiated endometrioid adenocarcinoma Stage IIIa,Moderately to poorly-differentiated,None,Superficial myometrium,53,III/IV,G3,No,No,Yes,High,13.9,1,10.9,1
+14,pateint12,Uterine moderately to poorly-differentiated endometrioid adenocarcinoma Stage II,Moderately to poorly-differentiated,None,Superficial myometrium,55,I/II,G3,Yes,No,Yes,High,73.4,0,65.8,1
+15,pateint13,Uterine moderately-differentiated endometrioid adenocarcinoma Stage Ia,Moderately-differentiated,Not resected,Superficial myometrium,50,I/II,G1/G2,No,No,No,Low,63.1,0,63.1,0
+16,pateint14,Uterine well to moderately-differentiated endometrioid adenocarcinoma Stage Ia,Well to moderately-differentiated,Not resected,Superficial myometrium,48,I/II,G1/G2,No,No,No,Low,42.5,0,42.5,0
+17,pateint15,Uterine moderately-differentiated endometrioid adenocarcinoma Stage Ia,Moderately-differentiated,None,Superficial myometrium,48,I/II,G1/G2,No,No,No,Low,59.2,0,59.2,0
+18,pateint16,Uterine moderately to poorly-differentiated endometrial adenocarcinoma Stage IVB,Moderately to poorly-differentiated,Not resected,Deep myometrium,47,III/IV,G3,No,Yes,Yes,High,27.9,1,27.9,1
+19,pateint17,Endometrial cancer Stage Ia,Well-differentiated,None,Superficial myometrium,55,I/II,G1/G2,No,No,No,Low,80.8,0,80.8,0
+20,pateint18,Endometrial cancer Stage Ia,Well-differentiated,None,Superficial myometrium,45,I/II,G1/G2,No,No,No,Low,62.1,0,62.1,0
+21,pateint19,Endometrial cancer Stage IIIC,Poorly-differentiated,2 nodes,Superficial myometrium,51,III/IV,G3,No,No,Yes,High,19.2,1,19.2,1
+22,pateint20,Endometrial cancer Stage Ia,Well-differentiated,None,Superficial myometrium,57,I/II,G1/G2,No,No,No,Low,46.5,0,46.5,0
+23,pateint21,Endometrial cancer Stage IIIC,Moderately-differentiated,1 node,Superficial myometrium,48,III/IV,G1/G2,No,No,No,High,71.6,0,71.6,0
+24,pateint22,Endometrial cancer Stage Ia,Well-differentiated,None,Mucosal layer,40,I/II,G1/G2,No,No,No,Low,59.9,0,59.9,0
+25,pateint23,Endometrial cancer Stage Ia,Well-differentiated,None,Superficial myometrium,55,I/II,G1/G2,No,No,No,High,44,0,44,0
+26,pateint24,Endometrial cancer Stage II,Moderately-differentiated,None,Superficial myometrium,60,I/II,G1/G2,No,No,Yes,Low,82,0,82,0
+27,pateint25,Endometrial cancer Stage IB,Well-differentiated,None,Deep myometrium,64,I/II,G1/G2,Yes,Yes,No,High,53.2,0,53.2,0
+28,pateint26,Endometrial cancer Stage IIIC,Well-differentiated,1 node,Superficial myometrium,51,III/IV,G1/G2,No,No,No,High,55.2,0,55.2,0
+29,pateint27,Endometrial cancer Stage Ia,Moderately-differentiated,None,Superficial myometrium,46,I/II,G1/G2,No,No,No,Low,68.9,0,68.9,0
+30,pateint28,Endometrial cancer Stage IIIA,Moderately-differentiated,None,Superficial myometrium,64,III/IV,G1/G2,No,No,No,High,80.8,0,58.2,1
+31,pateint29,Endometrial cancer Stage IIIA,Well-differentiated,None,Superficial myometrium,55,III/IV,G1/G2,No,No,No,High,54.5,0,32.9,1
+32,pateint30,Endometrial cancer Stage Ia,Well-differentiated,None,Superficial myometrium,39,I/II,G1/G2,No,No,No,Low,52.9,0,52.9,0
+33,pateint31,Endometrial cancer Stage Ia,Well-differentiated,None,Superficial myometrium,57,I/II,G1/G2,No,No,No,Low,53.9,0,53.9,0
+34,pateint32,Endometrial cancer Stage Ia,Well-differentiated,None,Superficial myometrium,54,I/II,G1/G2,No,No,No,Low,44.2,0,44.2,0
+35,pateint33,Endometrial cancer Stage II,Well-differentiated,None,Deep myometrium,74,I/II,G1/G2,No,Yes,Yes,High,44.6,0,25.8,1
+36,pateint34,Endometrial cancer Stage Ia,Localized,None,Mucosal layer,46,I/II,G1/G2,No,No,No,Low,66.8,0,66.8,0
+37,pateint35,Endometrial cancer Stage Ia,Well-differentiated,No surgery,No surgery,38,I/II,G1/G2,No,No,Yes,High,82.8,0,82.8,0
+38,pateint36,Endometrial cancer Stage Ia,Well-differentiated,None,Superficial myometrium,51,I/II,G1/G2,No,No,No,Low,39.5,0,39.5,0
+39,pateint37,Endometrial cancer Stage Ib,Moderately-differentiated,None,Superficial myometrium,65,I/II,G1/G2,No,No,No,Low,42.3,0,42.3,0
+40,pateint38,Endometrial cancer Stage Ia,Well-differentiated,None,Superficial myometrium,50,I/II,G1/G2,No,No,No,High,75.2,0,75.2,0
+41,pateint39,Endometrial cancer Stage Ia,Moderately to poorly-differentiated,None,Superficial myometrium,63,I/II,G3,No,No,No,Low,73.5,0,73.5,0
+42,pateint40,Endometrial cancer Stage Ia,Well-differentiated,None,Superficial myometrium,61,I/II,G1/G2,No,No,No,Low,83.1,0,83.1,0
+43,pateint41,Endometrial cancer Stage IIIc,Well-differentiated,Present,Superficial myometrium,33,III/IV,G1/G2,Yes,No,Yes,High,46.1,0,46.1,0
+44,pateint42,Endometrial cancer Stage Ib,Well-differentiated,None,Deep myometrium,54,I/II,G1/G2,No,Yes,No,Low,80.9,0,80.9,0
+45,pateint43,Endometrial cancer Stage IIIb,Poorly-differentiated,None,Full thickness,54,III/IV,G3,No,No,Yes,High,15.4,1,15.4,1
+46,pateint44,Endometrial cancer Stage IIIa,Well-differentiated,None,None,54,III/IV,G1/G2,No,No,No,High,69.5,0,37.6,1
+47,pateint45,Endometrial cancer,Well to moderately-differentiated,No surgery,No surgery,76,I/II,G1/G2,No,No,Yes,Low,79.9,0,79.9,0
+48,pateint46,Endometrial cancer Stage Ib,Poorly-differentiated,None,Present,67,I/II,G3,No,No,No,High,61,0,61,0
+49,pateint47,Endometrial cancer Stage Ia,Well-differentiated,None,Present,51,I/II,G1/G2,No,No,No,Low,55.1,0,55.1,0
+50,pateint48,Endometrial cancer Stage Ib,Well-differentiated,Not resected,Present,71,I/II,G1/G2,No,No,No,Low,73.1,0,73.1,0
+51,pateint49,Endometrial cancer Stage Ia,Well-differentiated,None,Present,51,I/II,G1/G2,No,No,No,Low,75.5,0,75.5,0
+52,pateint50,Endometrial cancer Stage Ia,Well-differentiated,None,Present,50,I/II,G1/G2,No,No,No,Low,81.7,0,81.7,0
+53,pateint51,Endometrial cancer Stage II,Well-differentiated,Present,Present,58,I/II,G1/G2,Yes,No,Yes,Low,39.3,0,39.3,0
+54,pateint52,Endometrial cancer Stage IIIa,Well-differentiated,None,Present,55,III/IV,G1/G2,No,No,Yes,Low,45.2,0,45.2,0
+55,pateint53,Endometrial cancer Stage IIIc1,Well-differentiated,Present,Present,54,III/IV,G1/G2,No,No,No,Low,73.7,0,73.7,0
+56,pateint54,Endometrial cancer Stage Ia,Moderately-differentiated,Not resected,Present,48,I/II,G1/G2,No,No,No,Low,68.4,0,68.4,0
+57,pateint55,Endometrial cancer Stage Ia,Poorly-differentiated,Not resected,Present,70,I/II,G3,No,No,No,Low,49,0,49,0
+58,pateint56,Endometrial cancer Stage IIIc1,Dedifferentiated,Present,Present,50,III/IV,G3,Yes,No,Yes,High,12.5,1,11.8,1
+59,pateint57,Endometrial cancer Stage Ia,Poorly-differentiated,None,Present,57,I/II,G3,No,No,No,High,64.5,0,64.5,0
+60,pateint58,Endometrial cancer Stage Ib,Well-differentiated,None,Present,80,I/II,G1/G2,No,No,No,Low,75.4,0,75.4,0
+61,pateint59,Endometrial cancer Stage Ia,Moderately-differentiated,None,Present,56,I/II,G1/G2,No,No,No,Low,58.1,0,58.1,0
+62,pateint60,Endometrial cancer Stage IIIc2,Well-differentiated,Present,Present,45,III/IV,G1/G2,Yes,No,No,High,28,1,28,1
+63,pateint61,Endometrial cancer Stage Ia,Moderately-differentiated,None,Present,73,I/II,G1/G2,No,No,No,Low,60.8,0,60.8,0
